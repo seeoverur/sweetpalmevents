@@ -4,12 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>About Sweet Palm Private Events | Charleston Catering</title>
-  <meta name="description" content="Sweet Palm Private Events is a Charleston catering company that wants the opportunity to earn your business. We cater offices, weddings, private events, and public gatherings across the Lowcountry." />
-  <meta name="robots" content="noindex, follow" />
+  <title>About Sweet Palm Coffee &amp; Food | Large Carryout Orders &amp; Party Platters Charleston SC</title>
+  <meta name="description" content="Sweet Palm Coffee on King Street takes large carryout orders — party platters, sandwich trays, boxed lunches, and bulk coffee — for offices, parties, and events in Charleston. Not full-service catering. Just really good food, in bulk." />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://sweetpalmevents.com/about.html" />
 
-  <!-- Bootstrap 5 -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,177 +30,65 @@
       --card-border: rgba(44,74,46,0.12);
       --section-alt: #f0f5f0;
     }
-
     * { box-sizing: border-box; }
+    body { background: var(--cream); color: var(--text-body); font-family: 'DM Sans', sans-serif; font-weight: 400; }
+    h1,h2,h3,h4 { font-family: 'Playfair Display', Georgia, serif; color: var(--forest); }
 
-    body {
-      background: var(--cream);
-      color: var(--text-body);
-      font-family: 'DM Sans', sans-serif;
-      font-weight: 400;
-    }
-
-    h1, h2, h3, h4 {
-      font-family: 'Playfair Display', Georgia, serif;
-      color: var(--forest);
-    }
-
-    /* ── TOP BAR ── */
-    .top-bar {
-      background: var(--forest);
-      color: rgba(255,255,255,.88);
-      font-size: .8rem;
-      padding: .45rem 0;
-      letter-spacing: .02em;
-    }
+    .top-bar { background: var(--forest); color: rgba(255,255,255,.88); font-size: .8rem; padding: .45rem 0; letter-spacing: .02em; }
     .top-bar a { color: var(--sage); text-decoration: none; }
     .top-bar a:hover { color: #fff; }
 
-    /* ── NAVBAR ── */
-    .nav-wrap {
-      background: rgba(250,248,244,0.96);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--card-border);
-      box-shadow: 0 2px 12px rgba(0,0,0,.06);
-    }
-    .navbar-brand {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.15rem;
-      color: var(--forest) !important;
-      font-weight: 600;
-    }
+    .nav-wrap { background: rgba(250,248,244,.96); backdrop-filter: blur(12px); border-bottom: 1px solid var(--card-border); box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+    .navbar-brand { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: var(--forest) !important; font-weight: 600; }
     .navbar-brand span { font-family: 'DM Sans', sans-serif; font-weight: 300; font-size: .9rem; color: var(--text-muted); }
     .nav-link { color: var(--text-body) !important; font-size: .9rem; font-weight: 500; }
     .nav-link:hover { color: var(--forest) !important; }
-    .btn-cta-nav {
-      background: var(--forest);
-      color: #fff !important;
-      border-radius: 50px;
-      padding: .4rem 1.1rem;
-      font-size: .85rem;
-      font-weight: 600;
-      border: none;
-      transition: background .2s;
-      text-decoration: none;
-    }
-    .btn-cta-nav:hover { background: var(--forest-light); color: #fff !important; }
-    .btn-call-nav {
-      background: transparent;
-      border: 1.5px solid var(--forest);
-      color: var(--forest) !important;
-      border-radius: 50px;
-      padding: .38rem 1rem;
-      font-size: .85rem;
-      font-weight: 600;
-      transition: all .2s;
-      text-decoration: none;
-    }
+    .btn-cta-nav { background: var(--forest); color: #fff !important; border-radius: 50px; padding: .4rem 1.1rem; font-size: .85rem; font-weight: 600; border: none; transition: background .2s; text-decoration: none; }
+    .btn-cta-nav:hover { background: var(--forest-light); }
+    .btn-call-nav { background: transparent; border: 1.5px solid var(--forest); color: var(--forest) !important; border-radius: 50px; padding: .38rem 1rem; font-size: .85rem; font-weight: 600; transition: all .2s; text-decoration: none; }
     .btn-call-nav:hover { background: var(--forest); color: #fff !important; }
 
-    /* ── PAGE HERO ── */
-    .page-hero {
-      background: var(--forest);
-      padding: 5rem 0 4rem;
-      position: relative;
-      overflow: hidden;
-    }
-    .page-hero::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(ellipse 900px 500px at 80% 50%, rgba(195,233,199,.08), transparent);
-    }
-    .page-hero-label {
-      font-size: .75rem;
-      text-transform: uppercase;
-      letter-spacing: .14em;
-      color: var(--sage);
-      font-weight: 600;
-      margin-bottom: .7rem;
-      font-family: 'DM Sans', sans-serif;
-    }
-    .page-hero h1 {
-      color: #fff;
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      margin-bottom: 1rem;
-    }
-    .page-hero .sub {
-      color: rgba(255,255,255,.7);
-      font-size: 1.05rem;
-      max-width: 560px;
-      line-height: 1.7;
-    }
+    .page-hero { background: var(--forest); padding: 5rem 0 4rem; position: relative; overflow: hidden; }
+    .page-hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 900px 500px at 80% 50%, rgba(195,233,199,.08), transparent); }
+    .page-hero-label { font-size: .75rem; text-transform: uppercase; letter-spacing: .14em; color: var(--sage); font-weight: 600; margin-bottom: .7rem; font-family: 'DM Sans', sans-serif; }
+    .page-hero h1 { color: #fff; font-size: clamp(2rem,4vw,2.8rem); margin-bottom: 1rem; }
+    .page-hero .sub { color: rgba(255,255,255,.7); font-size: 1.05rem; max-width: 580px; line-height: 1.7; }
 
-    /* ── SECTIONS ── */
     .section { padding: 5rem 0; }
     .section-alt { background: var(--section-alt); }
 
-    /* ── CARD ── */
-    .card-plain {
-      background: #fff;
-      border: 1px solid var(--card-border);
-      border-radius: 1.2rem;
-      padding: 2rem 2.2rem;
-    }
-    .card-forest {
-      background: var(--forest);
-      border-radius: 1.2rem;
-      padding: 2rem 2.2rem;
-      color: rgba(255,255,255,.85);
-    }
+    .card-plain { background: #fff; border: 1px solid var(--card-border); border-radius: 1.2rem; padding: 2rem 2.2rem; }
+    .card-forest { background: var(--forest); border-radius: 1.2rem; padding: 2rem 2.2rem; color: rgba(255,255,255,.85); }
     .card-forest h3 { color: #fff; }
     .card-forest a { color: var(--sage); text-decoration: none; }
     .card-forest a:hover { color: #fff; }
 
-    /* ── VALUE ITEMS ── */
-    .value-item {
-      display: flex;
-      gap: 1rem;
-      align-items: flex-start;
-      padding: 1.2rem 0;
-      border-bottom: 1px solid var(--card-border);
-    }
+    /* WHAT WE ARE / AREN'T */
+    .compare-row { display: flex; gap: 1rem; align-items: flex-start; padding: 1rem 0; border-bottom: 1px solid var(--card-border); }
+    .compare-row:last-child { border-bottom: none; }
+    .compare-badge { width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .8rem; flex-shrink: 0; margin-top: 2px; font-weight: 700; }
+    .badge-yes { background: var(--forest); color: #fff; }
+    .badge-no { background: #f0e8e8; color: #a05050; }
+    .compare-text strong { display: block; font-size: .93rem; color: var(--text-body); margin-bottom: .15rem; }
+    .compare-text span { font-size: .85rem; color: var(--text-muted); line-height: 1.55; }
+
+    .value-item { display: flex; gap: 1rem; align-items: flex-start; padding: 1.2rem 0; border-bottom: 1px solid var(--card-border); }
     .value-item:last-child { border-bottom: none; }
-    .value-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: .75rem;
-      background: var(--section-alt);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.2rem;
-      flex-shrink: 0;
-    }
+    .value-icon { width: 44px; height: 44px; border-radius: .75rem; background: var(--section-alt); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
     .value-title { font-weight: 600; color: var(--forest); margin-bottom: .2rem; font-size: .95rem; }
     .value-desc { font-size: .88rem; color: var(--text-muted); line-height: 1.6; margin: 0; }
 
-    /* ── IMG TILE ── */
-    .img-tile {
-      border-radius: 1rem;
-      overflow: hidden;
-      height: 260px;
-      border: 1px solid var(--card-border);
-    }
+    .img-tile { border-radius: 1rem; overflow: hidden; height: 260px; border: 1px solid var(--card-border); }
     .img-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
     .img-tile:hover img { transform: scale(1.03); }
 
-    /* ── FOOTER ── */
-    footer {
-      background: var(--warm-dark);
-      color: rgba(255,255,255,.55);
-      padding: 3rem 0 1.5rem;
-      font-size: .85rem;
-    }
-    footer h5 {
-      font-family: 'DM Sans', sans-serif;
-      font-weight: 600;
-      color: rgba(255,255,255,.9);
-      font-size: .85rem;
-      text-transform: uppercase;
-      letter-spacing: .08em;
-      margin-bottom: .8rem;
-    }
+    .btn-forest { background: var(--forest); color: #fff; border: none; border-radius: 50px; padding: .65rem 1.6rem; font-weight: 600; font-size: .92rem; text-decoration: none; transition: background .2s; display: inline-block; }
+    .btn-forest:hover { background: var(--forest-light); color: #fff; }
+    .btn-outline-forest { background: transparent; border: 1.5px solid var(--forest); color: var(--forest); border-radius: 50px; padding: .62rem 1.4rem; font-weight: 600; font-size: .92rem; text-decoration: none; transition: all .2s; display: inline-block; }
+    .btn-outline-forest:hover { background: var(--forest); color: #fff; }
+
+    footer { background: var(--warm-dark); color: rgba(255,255,255,.55); padding: 3rem 0 1.5rem; font-size: .85rem; }
+    footer h5 { font-family: 'DM Sans', sans-serif; font-weight: 600; color: rgba(255,255,255,.9); font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; margin-bottom: .8rem; }
     footer a { color: rgba(255,255,255,.55); text-decoration: none; transition: color .2s; }
     footer a:hover { color: var(--sage); }
     .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: #fff; margin-bottom: .4rem; }
@@ -210,48 +97,19 @@
     .city-tag::after { content: '•'; margin-left: .5rem; color: rgba(255,255,255,.18); }
     .city-tag:last-child::after { content: ''; }
 
-    /* ── BTN UTIL ── */
-    .btn-forest {
-      background: var(--forest);
-      color: #fff;
-      border: none;
-      border-radius: 50px;
-      padding: .65rem 1.6rem;
-      font-weight: 600;
-      font-size: .92rem;
-      text-decoration: none;
-      transition: background .2s;
-      display: inline-block;
-    }
-    .btn-forest:hover { background: var(--forest-light); color: #fff; }
-    .btn-outline-forest {
-      background: transparent;
-      border: 1.5px solid var(--forest);
-      color: var(--forest);
-      border-radius: 50px;
-      padding: .62rem 1.4rem;
-      font-weight: 600;
-      font-size: .92rem;
-      text-decoration: none;
-      transition: all .2s;
-      display: inline-block;
-    }
-    .btn-outline-forest:hover { background: var(--forest); color: #fff; }
-
     @media (max-width: 768px) {
       .page-hero { padding: 4rem 0 3rem; }
       .section { padding: 3.5rem 0; }
     }
   </style>
 </head>
-
 <body>
 
-  <!-- TOP CONTACT BAR -->
+  <!-- TOP BAR -->
   <div class="top-bar">
     <div class="container">
       <div class="d-flex justify-content-between align-items-center flex-wrap gap-1">
-        <div>📍 471 King Street, Charleston, SC 29403 &nbsp;|&nbsp; Serving the Charleston Lowcountry</div>
+        <div>📍 471 King Street, Charleston, SC 29403 &nbsp;|&nbsp; Party Platters · Catering Pickup · Mobile Coffee Cart</div>
         <div class="d-flex gap-3">
           <a href="tel:+18433270347">📞 843-327-0347</a>
           <a href="mailto:info@sweetpalmcoffee.com">✉ info@sweetpalmcoffee.com</a>
@@ -263,25 +121,21 @@
   <!-- NAVBAR -->
   <nav class="navbar navbar-expand-lg nav-wrap sticky-top">
     <div class="container">
-      <a class="navbar-brand" href="index.html">
-        Sweet Palm Events <span>&nbsp;• Catering &amp; Food Service</span>
-      </a>
-
+      <a class="navbar-brand" href="index.html">Sweet Palm Coffee &amp; Food <span>&nbsp;• Platters &amp; Catering Pickup</span></a>
       <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
         <span class="navbar-toggler-icon" style="transform:scale(.75);"></span>
       </button>
-
       <div class="collapse navbar-collapse" id="navMain">
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0 me-lg-3">
-          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#events">Event Types</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#platters">Platters &amp; Trays</a></li>
           <li class="nav-item"><a class="nav-link" href="index.html#how-it-works">How It Works</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#coffee-cart">Coffee Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contact">Order Now</a></li>
         </ul>
         <div class="d-flex flex-wrap gap-2 mt-2 mt-lg-0">
           <a class="btn-call-nav" href="tel:+18433270347">Call 843-327-0347</a>
-          <a class="btn-cta-nav" href="index.html#contact">Request a Quote</a>
+          <a class="btn-cta-nav" href="https://www.toasttab.com/local/order/sweetpalmcoffee" target="_blank" rel="noopener">Order Online</a>
         </div>
       </div>
     </div>
@@ -291,33 +145,31 @@
   <header class="page-hero">
     <div class="container" style="position:relative;z-index:2;">
       <div class="page-hero-label">About Us</div>
-      <h1>We Want the Chance to Earn Your Business</h1>
+      <h1>We're a Coffee Shop That Does Large Carryout Orders — Not a Catering Company</h1>
       <p class="sub">
-        Sweet Palm Private Events is a catering company based in Charleston, SC. We're not the biggest name in the room — but we show up, we care about the details, and we genuinely want to be the caterer that makes your event run well.
+        Sweet Palm Coffee &amp; Food is a café on King Street in Charleston. We make great food and coffee — and we'll make a lot of it for your group. You order, we prep, you pick it up. That's the whole thing.
       </p>
     </div>
   </header>
 
-  <!-- MAIN ABOUT SECTION -->
+  <!-- MAIN ABOUT -->
   <section class="section">
     <div class="container">
       <div class="row gy-5 align-items-start">
-
         <div class="col-lg-7">
-          <h2 style="font-size:1.9rem;margin-bottom:1.2rem;">What We're About</h2>
+          <h2 style="font-size:1.9rem;margin-bottom:1.2rem;">What We Actually Do</h2>
           <p style="color:var(--text-muted);line-height:1.85;font-size:1rem;margin-bottom:1.2rem;">
-            We are the catering branch of Sweet Palm Coffee &amp; Food, a local coffee shop at 471 King Street in Charleston. We started doing catering because the same guests who loved our coffee kept asking us to bring that experience to their events — and it made sense. Food and drink that people actually enjoy, served by people who actually care.
+            Sweet Palm Coffee &amp; Food has been serving customers at 471 King Street in Charleston for years. People love the food, they love the coffee, and at some point they started asking: <em>"Can we get this for a big group?"</em> The answer is yes — and that's what this is.
           </p>
           <p style="color:var(--text-muted);line-height:1.85;font-size:1rem;margin-bottom:1.2rem;">
-            We cater all types of events — office lunches, corporate functions, weddings, private parties, fundraisers, and public gatherings. Every event gets its own conversation. There's no standard package we push on anyone, because a team lunch for 20 people and a 150-person wedding reception are completely different jobs that deserve completely different planning.
+            We take <strong>large carryout orders</strong> from our regular menu — sandwich platters, salad trays, boxed lunches, breakfast spreads, bulk coffee and drinks — for offices, corporate teams, parties, and events. You call ahead or order online, we have everything ready, and you pick it up at King Street.
           </p>
           <p style="color:var(--text-muted);line-height:1.85;font-size:1rem;">
-            If you're looking for a caterer and want to hear what we can do for your specific event, we'd genuinely like the opportunity to talk. Call us, tell us what you're working on, and we'll give you a straight answer on whether we're the right fit and what it would cost.
+            We also rent a <strong>mobile espresso cart</strong> that we bring to your location — the one exception to the carryout-only model. For everything else, the food comes to you the same way it always has: packaged up and ready to go.
           </p>
-
           <div class="d-flex flex-wrap gap-2 mt-4">
-            <a href="tel:+18433270347" class="btn-forest">Call Us: 843-327-0347</a>
-            <a href="index.html#contact" class="btn-outline-forest">Send a Message</a>
+            <a href="https://www.toasttab.com/local/order/sweetpalmcoffee" target="_blank" rel="noopener" class="btn-forest">🛒 Order Online</a>
+            <a href="tel:+18433270347" class="btn-outline-forest">📞 Call 843-327-0347</a>
           </div>
         </div>
 
@@ -325,116 +177,174 @@
           <div class="row g-3">
             <div class="col-12">
               <div class="img-tile" style="height:220px;">
-                <img src="assets/sweetpalmevents5.JPEG" alt="Sweet Palm catering setup" />
+                <img src="assets/sweetpalmevents5.JPEG" alt="Sweet Palm Coffee food and drinks for large carryout orders" />
               </div>
             </div>
             <div class="col-6">
               <div class="img-tile" style="height:160px;">
-                <img src="assets/sweetpalmevents1.JPEG" alt="Catering food service" />
+                <img src="assets/sweetpalmevents1.JPEG" alt="Party platters and food trays Charleston SC" />
               </div>
             </div>
             <div class="col-6">
               <div class="img-tile" style="height:160px;">
-                <img src="assets/sweetpalmevents2.JPEG" alt="Event catering detail" />
+                <img src="assets/sweetpalmevents2.JPEG" alt="Mobile espresso cart Sweet Palm Charleston" />
               </div>
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- HOW WE WORK -->
+  <!-- WHAT WE ARE / AREN'T -->
   <section class="section section-alt">
     <div class="container">
       <div class="row gy-5 align-items-start">
-
         <div class="col-lg-5">
-          <h2 style="font-size:1.75rem;margin-bottom:.5rem;">How We Work with Clients</h2>
+          <h2 style="font-size:1.75rem;margin-bottom:.5rem;">What We Are — and What We're Not</h2>
           <p style="color:var(--text-muted);font-size:.95rem;line-height:1.75;margin-bottom:0;">
-            Our process is straightforward. You call or message us, we learn about your event, and we put together a plan that fits. No online forms that go nowhere, no generic quotes — just a real conversation with people who want to help you pull it off.
+            A lot of people search for catering and expect staffed events, on-site service, and full setup. That's not us — and we'd rather be upfront about it than waste your time. Here's exactly what we do and don't do.
           </p>
         </div>
 
         <div class="col-lg-7">
           <div class="card-plain">
+
+            <div class="compare-row">
+              <div class="compare-badge badge-yes">✓</div>
+              <div class="compare-text">
+                <strong>Large carryout orders from our menu</strong>
+                <span>Sandwich platters, salad trays, boxed lunches, breakfast trays, party food, and bulk drinks — all available for group pickup in any quantity. Call ahead so we can have it ready.</span>
+              </div>
+            </div>
+
+            <div class="compare-row">
+              <div class="compare-badge badge-yes">✓</div>
+              <div class="compare-text">
+                <strong>Bulk coffee and drink orders</strong>
+                <span>Lattes, cold brew, espresso drinks, and specialty coffees in large quantities for your office, event, or party. Add it to any food order or order separately.</span>
+              </div>
+            </div>
+
+            <div class="compare-row">
+              <div class="compare-badge badge-yes">✓</div>
+              <div class="compare-text">
+                <strong>Mobile espresso cart rentals</strong>
+                <span>The one thing we bring to you — our mobile cart comes to your office, venue, or event and serves drinks on-site. Book by phone at 843-327-0347.</span>
+              </div>
+            </div>
+
+            <div class="compare-row">
+              <div class="compare-badge badge-no">✕</div>
+              <div class="compare-text">
+                <strong>We don't do staffed, full-service catering</strong>
+                <span>We don't set up at your venue, serve your guests table-side, or run an on-site kitchen. If that's what your event needs, you'll need a full-service caterer. We're something different and more straightforward.</span>
+              </div>
+            </div>
+
+            <div class="compare-row">
+              <div class="compare-badge badge-no">✕</div>
+              <div class="compare-text">
+                <strong>We don't do delivery</strong>
+                <span>Orders are picked up at 471 King Street, Charleston. The exception is the coffee cart — that comes to you. Everything else is carryout.</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section">
+    <div class="container">
+      <div class="row gy-5 align-items-start">
+        <div class="col-lg-5">
+          <h2 style="font-size:1.75rem;margin-bottom:.5rem;">How Ordering Works</h2>
+          <p style="color:var(--text-muted);font-size:.95rem;line-height:1.75;margin-bottom:1.2rem;">
+            No catering contracts, no minimums, no complicated process. This is how it works from start to finish.
+          </p>
+          <a href="https://www.toasttab.com/local/order/sweetpalmcoffee" target="_blank" rel="noopener" class="btn-forest">View the Full Menu →</a>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card-plain">
+            <div class="value-item">
+              <div class="value-icon">🛒</div>
+              <div>
+                <div class="value-title">Browse our menu online</div>
+                <p class="value-desc">Everything at <a href="https://www.toasttab.com/local/order/sweetpalmcoffee" target="_blank" rel="noopener" style="color:var(--forest);font-weight:600;">toasttab.com/local/order/sweetpalmcoffee</a> is available for large carryout. See what we have before you call.</p>
+              </div>
+            </div>
             <div class="value-item">
               <div class="value-icon">📞</div>
               <div>
-                <div class="value-title">You reach out — we listen first</div>
-                <p class="value-desc">We don't start with a price sheet. We start by asking what your event actually needs. Every catering job is different and we treat it that way.</p>
+                <div class="value-title">Call ahead for group orders</div>
+                <p class="value-desc">For groups of 10 or more, call 843-327-0347 at least a day ahead. This lets us prep everything properly and have it ready exactly at your pickup time. Smaller orders can go through online ordering directly.</p>
               </div>
             </div>
             <div class="value-item">
-              <div class="value-icon">🍽</div>
+              <div class="value-icon">📍</div>
               <div>
-                <div class="value-title">We build around your event, not a template</div>
-                <p class="value-desc">Menu, service style, timing, headcount — all of it gets designed around what works for your specific event and your specific guests.</p>
+                <div class="value-title">Pick up at 471 King Street</div>
+                <p class="value-desc">Come by at your agreed pickup time and everything is packaged and ready to go. No waiting around — we'll have it set.</p>
               </div>
             </div>
             <div class="value-item">
-              <div class="value-icon">💬</div>
+              <div class="value-icon">🎉</div>
               <div>
-                <div class="value-title">Pricing is honest and discussed by phone</div>
-                <p class="value-desc">We price every job based on what it actually requires. Call us and we'll give you a straightforward number — no hidden fees, no surprises on the day.</p>
-              </div>
-            </div>
-            <div class="value-item">
-              <div class="value-icon">✅</div>
-              <div>
-                <div class="value-title">We show up and handle the details</div>
-                <p class="value-desc">On the day of your event, we take care of the food and drink side so you can focus on your guests. That's the job and we take it seriously.</p>
+                <div class="value-title">Take it wherever you need it</div>
+                <p class="value-desc">Office, backyard, party venue, conference room — the food goes where you go. Everything is packaged for easy transport and ready to serve.</p>
               </div>
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- THE PITCH / CLOSING -->
-  <section class="section">
+  <!-- CLOSING CTA -->
+  <section class="section section-alt" style="padding:4rem 0;">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-8 text-center">
-          <h2 style="font-size:1.9rem;margin-bottom:1rem;">Give Us a Shot</h2>
+          <h2 style="font-size:1.9rem;margin-bottom:1rem;">Good Food for Your Group — No Catering Contract Required</h2>
           <p style="color:var(--text-muted);line-height:1.85;font-size:1rem;max-width:580px;margin:0 auto 2rem;">
-            We're not going to oversell ourselves. What we can tell you is that we're a local Charleston business that cares about the work, takes catering seriously, and wants to build a reputation one well-fed event at a time. If you have an event coming up — office lunch, wedding, party, fundraiser, whatever it is — call us and let us make the case.
+            If you need party platters, boxed lunches, sandwich trays, or bulk coffee from a local Charleston spot you can actually trust — call us or order online. No event minimum, no staffing fee, no contract. Just food you pick up and take to your people.
           </p>
           <div class="d-flex flex-wrap gap-3 justify-content-center">
-            <a href="tel:+18433270347" class="btn-forest" style="font-size:1rem;padding:.75rem 2rem;">📞 Call 843-327-0347</a>
-            <a href="mailto:info@sweetpalmcoffee.com" class="btn-outline-forest" style="font-size:1rem;padding:.72rem 1.8rem;">Email Us</a>
+            <a href="https://www.toasttab.com/local/order/sweetpalmcoffee" target="_blank" rel="noopener" class="btn-forest" style="font-size:1rem;padding:.75rem 2rem;">🛒 Order Online Now</a>
+            <a href="tel:+18433270347" class="btn-outline-forest" style="font-size:1rem;padding:.72rem 1.8rem;">📞 Call 843-327-0347</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT INFO CARD -->
-  <section class="section section-alt" style="padding:3rem 0;">
+  <!-- CONTACT CARD -->
+  <section class="section" style="padding:3rem 0;">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-8">
           <div class="card-forest">
-            <h3 style="margin-bottom:1.2rem;">Contact &amp; Booking</h3>
+            <h3 style="margin-bottom:1.2rem;">Order &amp; Contact Info</h3>
             <div class="row g-3">
               <div class="col-sm-6">
-                <div style="font-size:.75rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Phone / Text</div>
+                <div style="font-size:.75rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Order Online</div>
+                <a href="https://www.toasttab.com/local/order/sweetpalmcoffee" target="_blank" rel="noopener" style="font-weight:600;font-size:.9rem;">View Menu &amp; Order at Toast →</a>
+              </div>
+              <div class="col-sm-6">
+                <div style="font-size:.75rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Call for Large Orders &amp; Cart</div>
                 <a href="tel:+18433270347" style="font-weight:600;font-size:.95rem;">843-327-0347</a>
               </div>
               <div class="col-sm-6">
-                <div style="font-size:.75rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Email</div>
-                <a href="mailto:info@sweetpalmcoffee.com" style="font-weight:600;font-size:.95rem;">info@sweetpalmcoffee.com</a>
-              </div>
-              <div class="col-sm-6">
-                <div style="font-size:.75rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Address</div>
+                <div style="font-size:.75rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Pickup Address</div>
                 <div style="font-size:.9rem;">471 King Street, Charleston, SC 29403</div>
               </div>
               <div class="col-sm-6">
-                <div style="font-size:.75rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Coffee Shop</div>
-                <a href="https://www.sweetpalmcoffee.com/" target="_blank" rel="noopener" style="font-size:.9rem;font-weight:600;">sweetpalmcoffee.com</a>
+                <div style="font-size:.75rem;color:rgba(255,255,255,.5);margin-bottom:.2rem;">Email</div>
+                <a href="mailto:info@sweetpalmcoffee.com" style="font-size:.9rem;font-weight:600;">info@sweetpalmcoffee.com</a>
               </div>
             </div>
           </div>
@@ -448,9 +358,9 @@
     <div class="container">
       <div class="row g-4 mb-4">
         <div class="col-lg-4">
-          <div class="footer-brand">Sweet Palm Private Events</div>
+          <div class="footer-brand">Sweet Palm Coffee &amp; Food</div>
           <p style="font-size:.85rem;line-height:1.7;color:rgba(255,255,255,.45);margin-bottom:1rem;">
-            Food and drink catering for offices, businesses, weddings, private parties, and public events across Charleston, SC.
+            Large carryout orders, party platters, sandwich trays, boxed lunches, and mobile espresso cart rentals. 471 King Street, Charleston SC.
           </p>
           <div style="font-size:.84rem;">
             <a href="tel:+18433270347" style="display:block;margin-bottom:.3rem;">📞 843-327-0347</a>
@@ -458,44 +368,40 @@
             <span style="color:rgba(255,255,255,.35);">📍 471 King Street, Charleston, SC 29403</span>
           </div>
         </div>
-
         <div class="col-sm-6 col-lg-4">
           <h5>Pages</h5>
           <ul style="list-style:none;padding:0;margin:0;">
             <li style="margin-bottom:.4rem;"><a href="index.html">Home</a></li>
-            <li style="margin-bottom:.4rem;"><a href="index.html#services">Services</a></li>
-            <li style="margin-bottom:.4rem;"><a href="index.html#events">Event Types</a></li>
+            <li style="margin-bottom:.4rem;"><a href="index.html#platters">Party Platters &amp; Trays</a></li>
             <li style="margin-bottom:.4rem;"><a href="index.html#how-it-works">How It Works</a></li>
+            <li style="margin-bottom:.4rem;"><a href="index.html#coffee-cart">Mobile Coffee Cart</a></li>
+            <li style="margin-bottom:.4rem;"><a href="index.html#faq">FAQ</a></li>
             <li style="margin-bottom:.4rem;"><a href="index.html#contact">Contact</a></li>
           </ul>
         </div>
-
         <div class="col-sm-6 col-lg-4">
-          <h5>Areas Served</h5>
+          <h5>Cart Service Areas</h5>
           <div style="display:flex;flex-wrap:wrap;gap:.3rem .5rem;">
-            <span class="city-tag">Charleston</span>
+            <span class="city-tag">Downtown Charleston</span>
             <span class="city-tag">James Island</span>
             <span class="city-tag">West Ashley</span>
             <span class="city-tag">Mount Pleasant</span>
-            <span class="city-tag">Hanahan</span>
             <span class="city-tag">Daniel Island</span>
-            <span class="city-tag">Goose Creek</span>
-            <span class="city-tag">Summerville</span>
             <span class="city-tag">North Charleston</span>
             <span class="city-tag">Isle of Palms</span>
             <span class="city-tag">Folly Beach</span>
             <span class="city-tag">Johns Island</span>
+            <span class="city-tag">Summerville</span>
           </div>
         </div>
       </div>
-
       <hr class="footer-divider" />
       <div class="d-flex flex-wrap justify-content-between align-items-center gap-2" style="font-size:.8rem;color:rgba(255,255,255,.35);">
-        <div>© <span id="year"></span> Sweet Palm Private Events — Charleston, SC</div>
+        <div>© <span id="year"></span> Sweet Palm Coffee &amp; Food — Charleston, SC</div>
         <div>
           <a href="tel:+18433270347" style="margin-right:.8rem;">Call</a>
           <a href="mailto:info@sweetpalmcoffee.com" style="margin-right:.8rem;">Email</a>
-          <a href="#" style="color:rgba(255,255,255,.35);">Back to Top ↑</a>
+          <a href="#">Back to Top ↑</a>
         </div>
       </div>
     </div>
